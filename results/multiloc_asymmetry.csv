@@ -1,0 +1,14 @@
+section,metric,n,mean,median,pct_multiloc_ge2,details
+modality_cardinality,OpenCell_raw_concepts,1087,1.6035,1.0,48.94,count_ge2=532
+modality_cardinality,OpenCell_core_compartments,1087,2.0028,2.0,54.65,count_ge2=594
+modality_cardinality,HPA_raw_concepts,1087,1.9476,2.0,64.03,count_ge2=696
+modality_cardinality,HPA_core_compartments,1087,2.2723,2.0,67.16,count_ge2=730
+modality_cardinality,grassp_raw_concepts,1087,1.3054,1.0,27.23,count_ge2=296
+modality_cardinality,grassp_core_compartments,1087,1.3054,1.0,27.23,count_ge2=296
+pairwise_asymmetry_raw_concepts,OpenCell_vs_HPA,1087,-0.3441,,-15.09,wilcoxon_p=1.708e-25; OpenCell_only_multiloc=138; HPA_only_multiloc=302; mcnemar_p=7.804e-15
+pairwise_asymmetry_raw_concepts,OpenCell_vs_grassp,1087,0.2981,,21.71,wilcoxon_p=4.837e-28; OpenCell_only_multiloc=371; grassp_only_multiloc=135; mcnemar_p=1.512e-25
+pairwise_asymmetry_raw_concepts,HPA_vs_grassp,1087,0.6421,,36.8,wilcoxon_p=1.912e-70; HPA_only_multiloc=474; grassp_only_multiloc=74; mcnemar_p=3.844e-65
+dual_localization_pairs,Nucleus + Cytoplasm/Cytosol,412,,,,"OC=238, HPA=247, grassp=111, union_any=412"
+dual_localization_pairs,Mitochondrion + Cytoplasm/Cytosol,14,,,,"OC=2, HPA=12, grassp=1, union_any=14"
+dual_localization_pairs,ER + Golgi,20,,,,"OC=11, HPA=7, grassp=7, union_any=20"
+dual_localization_pairs,Nucleus + Nucleolus,145,,,,"OC=35, HPA=104, grassp=60, union_any=145"

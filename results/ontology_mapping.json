@@ -1,0 +1,312 @@
+{
+  "core_compartments": [
+    "Nucleus",
+    "Nucleolus",
+    "Cytoplasm/Cytosol",
+    "Mitochondrion",
+    "ER",
+    "Golgi",
+    "Plasma membrane",
+    "Endosome",
+    "Lysosome",
+    "Peroxisome",
+    "Cytoskeleton",
+    "Centrosome",
+    "RNA granules/P-body"
+  ],
+  "mapping": {
+    "OpenCell": {
+      "nucleoplasm": [
+        "Nucleus"
+      ],
+      "chromatin": [
+        "Nucleus"
+      ],
+      "nuclear_membrane": [
+        "Nucleus"
+      ],
+      "nuclear_punctae": [
+        "Nucleus"
+      ],
+      "nucleolus_gc": [
+        "Nucleolus"
+      ],
+      "nucleolus_fc_dfc": [
+        "Nucleolus"
+      ],
+      "cytoplasmic": [
+        "Cytoplasm/Cytosol"
+      ],
+      "mitochondria": [
+        "Mitochondrion"
+      ],
+      "er": [
+        "ER"
+      ],
+      "golgi": [
+        "Golgi"
+      ],
+      "membrane": [
+        "Plasma membrane"
+      ],
+      "cell_contact": [
+        "Plasma membrane"
+      ],
+      "focal_adhesions": [
+        "Plasma membrane"
+      ],
+      "centrosome": [
+        "Centrosome"
+      ],
+      "cytoskeleton": [
+        "Cytoskeleton"
+      ],
+      "vesicles": [
+        "Endosome",
+        "Lysosome",
+        "Peroxisome"
+      ],
+      "big_aggregates": [
+        "RNA granules/P-body"
+      ]
+    },
+    "HPA": {
+      "Nucleoplasm": [
+        "Nucleus"
+      ],
+      "Nuclear bodies": [
+        "Nucleus"
+      ],
+      "Nuclear speckles": [
+        "Nucleus"
+      ],
+      "Nuclear membrane": [
+        "Nucleus"
+      ],
+      "Mitotic chromosome": [
+        "Nucleus"
+      ],
+      "Kinetochore": [
+        "Nucleus"
+      ],
+      "Nucleoli": [
+        "Nucleolus"
+      ],
+      "Nucleoli fibrillar center": [
+        "Nucleolus"
+      ],
+      "Nucleoli rim": [
+        "Nucleolus"
+      ],
+      "Cytosol": [
+        "Cytoplasm/Cytosol"
+      ],
+      "Aggresome": [
+        "Cytoplasm/Cytosol"
+      ],
+      "Rods & Rings": [
+        "Cytoplasm/Cytosol"
+      ],
+      "Mitochondria": [
+        "Mitochondrion"
+      ],
+      "Endoplasmic reticulum": [
+        "ER"
+      ],
+      "Golgi apparatus": [
+        "Golgi"
+      ],
+      "Plasma membrane": [
+        "Plasma membrane"
+      ],
+      "Cell Junctions": [
+        "Plasma membrane"
+      ],
+      "Focal adhesion sites": [
+        "Plasma membrane"
+      ],
+      "Endosomes": [
+        "Endosome"
+      ],
+      "Lysosomes": [
+        "Lysosome"
+      ],
+      "Peroxisomes": [
+        "Peroxisome"
+      ],
+      "Vesicles": [
+        "Endosome",
+        "Lysosome",
+        "Peroxisome"
+      ],
+      "Actin filaments": [
+        "Cytoskeleton"
+      ],
+      "Microtubules": [
+        "Cytoskeleton"
+      ],
+      "Intermediate filaments": [
+        "Cytoskeleton"
+      ],
+      "Microtubule ends": [
+        "Cytoskeleton"
+      ],
+      "Mitotic spindle": [
+        "Cytoskeleton"
+      ],
+      "Cytokinetic bridge": [
+        "Cytoskeleton"
+      ],
+      "Midbody": [
+        "Cytoskeleton"
+      ],
+      "Midbody ring": [
+        "Cytoskeleton"
+      ],
+      "Cleavage furrow": [
+        "Cytoskeleton"
+      ],
+      "Centrosome": [
+        "Centrosome"
+      ],
+      "Centriolar satellite": [
+        "Centrosome"
+      ],
+      "Basal body": [
+        "Centrosome"
+      ],
+      "Flagellar centriole": [
+        "Centrosome"
+      ],
+      "Primary cilium": [
+        "Centrosome"
+      ],
+      "Primary cilium tip": [
+        "Centrosome"
+      ],
+      "Primary cilium transition zone": [
+        "Centrosome"
+      ],
+      "Cytoplasmic bodies": [
+        "RNA granules/P-body"
+      ],
+      "Acrosome": [],
+      "Annulus": [],
+      "Calyx": [],
+      "Connecting piece": [],
+      "End piece": [],
+      "Equatorial segment": [],
+      "Mid piece": [],
+      "Perinuclear theca": [],
+      "Principal piece": [],
+      "Lipid droplets": []
+    },
+    "grassp": {
+      "Nucleus": [
+        "Nucleus"
+      ],
+      "Nucleus membrane": [
+        "Nucleus"
+      ],
+      "Nuclear pore complex": [
+        "Nucleus"
+      ],
+      "Nucleolus": [
+        "Nucleolus"
+      ],
+      "Cytoplasm": [
+        "Cytoplasm/Cytosol"
+      ],
+      "40S cytosolic ribosome": [
+        "Cytoplasm/Cytosol"
+      ],
+      "60S cytosolic ribosome": [
+        "Cytoplasm/Cytosol"
+      ],
+      "Proteasome": [
+        "Cytoplasm/Cytosol"
+      ],
+      "Mitochondrion": [
+        "Mitochondrion"
+      ],
+      "Endoplasmic reticulum": [
+        "ER"
+      ],
+      "ERGIC": [
+        "ER",
+        "Golgi"
+      ],
+      "Golgi apparatus": [
+        "Golgi"
+      ],
+      "Cell membrane": [
+        "Plasma membrane"
+      ],
+      "Cell cortex": [
+        "Plasma membrane"
+      ],
+      "Endosome": [
+        "Endosome"
+      ],
+      "Early endosome": [
+        "Endosome"
+      ],
+      "Lysosome": [
+        "Lysosome"
+      ],
+      "Peroxisome": [
+        "Peroxisome"
+      ],
+      "Cytoskeleton": [
+        "Cytoskeleton"
+      ],
+      "Centrosome": [
+        "Centrosome"
+      ],
+      "Cilium": [
+        "Centrosome"
+      ],
+      "RNA granules": [
+        "RNA granules/P-body"
+      ],
+      "P-body": [
+        "RNA granules/P-body"
+      ],
+      "Stress granule": [
+        "RNA granules/P-body"
+      ],
+      "Autophagosome": [],
+      "Lipid droplet": []
+    }
+  },
+  "condensate_raw_terms": [
+    "Cytoplasmic bodies",
+    "Nuclear bodies",
+    "Nuclear speckles",
+    "Nucleoli",
+    "Nucleoli fibrillar center",
+    "Nucleoli rim",
+    "Nucleolus",
+    "P-body",
+    "RNA granules",
+    "Stress granule",
+    "big_aggregates",
+    "nuclear_punctae",
+    "nucleolus_fc_dfc",
+    "nucleolus_gc"
+  ],
+  "unmapped_or_excluded_term_counts": {
+    "HPA:UNMAPPED:Acrosome": 322,
+    "HPA:UNMAPPED:Annulus": 154,
+    "HPA:UNMAPPED:Calyx": 164,
+    "HPA:UNMAPPED:Connecting piece": 244,
+    "HPA:UNMAPPED:End piece": 532,
+    "HPA:UNMAPPED:Equatorial segment": 218,
+    "HPA:UNMAPPED:Lipid droplets": 136,
+    "HPA:UNMAPPED:Mid piece": 994,
+    "HPA:UNMAPPED:Perinuclear theca": 156,
+    "HPA:UNMAPPED:Principal piece": 1004,
+    "grassp:UNMAPPED:Autophagosome": 25,
+    "grassp:UNMAPPED:Lipid droplet": 10
+  }
+}

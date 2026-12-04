@@ -1,0 +1,12 @@
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/tmp/
+data/tmp_tweet_imgs/
+results/tweet_figures/
+scripts/07a_fetch_tweet_images.py
+scripts/07b_render_tweet_figures.py
+

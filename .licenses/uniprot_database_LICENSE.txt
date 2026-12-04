@@ -1,0 +1,5 @@
+User notified on 2026-12-04T13:50:30Z:
+This project uses data from the UniProt Knowledgebase (UniProtKB).
+Please review the license and API query terms at:
+- https://www.uniprot.org/help/license
+- https://www.uniprot.org/help/api_queries

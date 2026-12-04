@@ -1,0 +1,53 @@
+{
+  "uniprot_lookup": {
+    "reviewed_total": 20430,
+    "unique_gene_primary": 20129,
+    "ambiguous_gene_primary": 60,
+    "unique_synonym_fallbacks": 20834,
+    "reviewed_set_size": 20430
+  },
+  "opencell": {
+    "raw_rows": 1310,
+    "dropped_nonreviewed_uniprot": 0,
+    "duplicate_canonical_uniprot": 0,
+    "dropped_no_core_label": 0,
+    "harmonized_rows": 1300
+  },
+  "hpa": {
+    "raw_rows": 13658,
+    "mapping_sources": {
+      "hpa_uniprot": 13373,
+      "gene_primary": 103,
+      "gene_synonym": 5,
+      "unmapped": 177
+    },
+    "duplicate_uniprot_collapsed": 67,
+    "dropped_no_core_label": 149,
+    "harmonized_rows": 13265
+  },
+  "grassp_panhuman": {
+    "raw_rows": 9530,
+    "dropped_nonreviewed": 0,
+    "isoform_rows_collapsed": 0,
+    "dropped_no_compact_or_unmapped": 344,
+    "harmonized_rows": 9186
+  },
+  "grassp_hein25": {
+    "raw_rows": 8450,
+    "dropped_nonreviewed": 145,
+    "isoform_rows_collapsed": 287,
+    "dropped_no_compact_or_unmapped": 441,
+    "harmonized_rows": 7577
+  },
+  "grassp_frank26": {
+    "raw_rows": 8595,
+    "dropped_nonreviewed": 0,
+    "isoform_rows_collapsed": 232,
+    "dropped_no_compact_or_unmapped": 1021,
+    "harmonized_rows": 7342
+  },
+  "intersection_3way": 1087,
+  "oc_in_hein25": 1025,
+  "oc_in_frank26": 999,
+  "oc_in_either_hek_ms": 1066
+}

@@ -1,0 +1,6 @@
+filter_name,n_total,n_Full_3way_agreement,pct_Full_3way_agreement,n_Partial_multiloc_bridge,n_OpenCell_only_outlier,pct_OpenCell_only_outlier,n_HPA_only_outlier,pct_HPA_only_outlier,n_grassp_only_outlier,pct_grassp_only_outlier,n_3way_disagreement,OR_OC_terminal_tm,p_OC_terminal_tm,OR_HPA_low_reliability,p_HPA_low_reliability,OR_GP_condensate,p_GP_condensate
+Baseline_all,1087,847,77.92,118,24,2.21,62,5.7,27,2.48,9,4.06,0.005758083583759549,3.477,3.7906809129574155e-06,0.553,0.5633250721420894
+grassp_prob_gt_0.7,765,635,83.01,66,12,1.57,41,5.36,9,1.18,2,7.532,0.0027728466057745046,3.825,7.1841242928235e-05,1.459,0.6472149518044108
+grassp_prob_gt_0.8,496,438,88.31,31,6,1.21,16,3.23,5,1.01,0,6.565,0.06658291536047921,8.274,8.086914392197011e-05,2.283,0.3206323026386214
+HPA_Enhanced_or_Supported,753,617,81.94,71,14,1.86,27,3.59,17,2.26,7,6.586,0.003871450832267055,,1.0,0.381,0.4907994254976635
+Combined_gp_gt_0.7_and_HPA_EnhSup,550,476,86.55,41,8,1.45,18,3.27,6,1.09,1,22.374,0.00010858305386970048,,1.0,0.933,1.0

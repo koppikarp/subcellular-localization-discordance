@@ -1,0 +1,21 @@
+oc_gene,uniprot_id,grassp_assay_split,gp_raw_compact,gp_full_set,gp_top1_prob,hein25_full_set,frank26_full_set,oc_full_set,hpa_full_set,hpa_reliability,consensus_condensate_oc_hpa,is_peripheral_membrane,isoform_count,has_isoform_diff_loc,gp_n_maps_detected,score
+DBNL,Q9UJU6,Both_DC_and_OrgIP_failure,Cytoplasm/Cytoskeleton,Cytoplasm/Cytosol|Cytoskeleton,0.742059588432312,Cytoskeleton,Cytoplasm/Cytosol,Endosome|Lysosome|Peroxisome|Plasma membrane,Plasma membrane|Endosome|Lysosome|Peroxisome,Supported,False,True,6,False,65,80
+FNBP1,Q96RU3,Both_DC_and_OrgIP_failure,Cytoplasm,Cytoplasm/Cytosol,0.8005613684654236,Cytoplasm/Cytosol,Cytoplasm/Cytosol,Plasma membrane,Plasma membrane|Endosome|Lysosome|Peroxisome,Supported,False,True,5,False,38,80
+PI4KB,Q9UBF8,Both_DC_and_OrgIP_failure,Cytoplasm,Cytoplasm/Cytosol,0.8053656816482544,Cytoplasm/Cytosol,Cytoplasm/Cytosol,Golgi,Golgi,Supported,False,True,3,False,27,80
+TJP1,Q07157,Both_DC_and_OrgIP_failure,Cytoplasm/Cytoskeleton,Cytoplasm/Cytosol|Cytoskeleton,0.6400448679924011,Cytoskeleton,Mitochondrion,Plasma membrane,Plasma membrane,Enhanced,False,True,2,False,63,70
+CKAP2,Q8WWK9,Both_DC_and_OrgIP_failure,Nucleus,Nucleus,0.8350242972373962,Cytoplasm/Cytosol,Cytoplasm/Cytosol,Centrosome|Cytoskeleton,Cytoskeleton|Centrosome,Supported,False,False,4,False,38,65
+ARL13B,Q3SXY8,Both_DC_and_OrgIP_failure,Cell membrane,Plasma membrane,0.6527842879295349,Plasma membrane,Plasma membrane,Centrosome,Cytoskeleton|Centrosome,Supported,False,False,3,False,26,65
+ITSN1,Q15811,Incomplete_HEK293T_coverage,Cytoplasm,Cytoplasm/Cytosol,0.644803524017334,Cytoplasm/Cytosol,,Plasma membrane,Plasma membrane|Nucleus,Supported,False,False,13,True,46,60
+TCOF1,Q13428,DC_only_failure,Nucleus,Nucleus,0.9394562244415283,Nucleolus,Nucleus,Nucleolus,Nucleolus,Enhanced,True,False,8,False,54,60
+TJP2,Q9UDY2,Incomplete_HEK293T_coverage,Cytoplasm,Cytoplasm/Cytosol,0.7510482668876648,,Cytoplasm/Cytosol,Plasma membrane,Plasma membrane|Nucleus,Enhanced,False,True,7,False,50,60
+SEC13,P55735,OrgIP_only_failure,Cytoplasm,Cytoplasm/Cytosol,0.674504816532135,Golgi,Nucleus,Endosome|Lysosome|Peroxisome|Golgi|Nucleus,Nucleus|Endosome|Lysosome|Peroxisome,Supported,False,True,4,False,82,60
+ARFGEF2,Q9Y6D5,Both_DC_and_OrgIP_failure,Cytoplasm,Cytoplasm/Cytosol,0.6400448679924011,Cytoplasm/Cytosol|Nucleus,Cytoplasm/Cytosol,RNA granules/P-body|Golgi,Golgi,Supported,False,False,1,False,56,55
+ARL1,P40616,Neither_HEK293T_fails_panhuman_integration_only,Cytoplasm,Cytoplasm/Cytosol,0.6399216651916504,Golgi,Cytoplasm/Cytosol|Golgi,Golgi,Golgi,Supported,False,True,2,False,72,50
+SEC24D,O94855,Both_DC_and_OrgIP_failure,Cytoplasm/Golgi apparatus,Cytoplasm/Cytosol|Golgi,0.6402127742767334,Golgi,Cytoplasm/Cytosol|Golgi,Endosome|Lysosome|Peroxisome,Endosome|Lysosome|Peroxisome,Approved,False,True,2,False,70,50
+ATP6V1B2,P21281,Incomplete_HEK293T_coverage,Cytoplasm,Cytoplasm/Cytosol,0.5708761215209961,,Cytoplasm/Cytosol,Endosome|Lysosome|Peroxisome,Endosome|Lysosome|Peroxisome,Supported,False,True,1,False,88,50
+NPM3,O75607,Both_DC_and_OrgIP_failure,Nucleus,Nucleus,0.9394562244415283,Nucleus,Nucleus,Nucleolus,Cytoskeleton|Cytoplasm/Cytosol|Nucleolus,Approved,True,False,1,False,59,50
+SAR1B,Q9Y6B6,Both_DC_and_OrgIP_failure,Cytoplasm,Cytoplasm/Cytosol,0.7443180084228516,Golgi,Cytoplasm/Cytosol,Golgi|ER,ER,Approved,False,True,1,False,50,50
+ARFIP1,P53367,DC_only_failure,Cytoplasm,Cytoplasm/Cytosol,0.6351980566978455,Golgi,Cytoplasm/Cytosol,Golgi,Golgi|Endosome|Lysosome|Peroxisome|Nucleus,Supported,False,False,3,False,60,45
+RAB5A,P20339,Incomplete_HEK293T_coverage,Cell membrane,Plasma membrane,0.49717551469802856,Endosome|Golgi,,Cytoplasm/Cytosol|Endosome|Lysosome|Peroxisome,Endosome|Lysosome|Peroxisome|Nucleus,Supported,False,False,2,False,80,35
+SQSTM1,Q13501,Neither_HEK293T_fails_panhuman_integration_only,Cell membrane,Plasma membrane,0.4883935749530792,Cytoplasm/Cytosol,Cytoplasm/Cytosol,Endosome|Lysosome|Peroxisome|Nucleus|Cytoplasm/Cytosol,Cytoplasm/Cytosol|Endosome|Lysosome|Peroxisome,Supported,False,False,2,False,68,35
+VIM,P08670,DC_only_failure,Cytoplasm,Cytoplasm/Cytosol,0.5704530477523804,Cytoskeleton,Nucleus,Cytoskeleton,Cytoskeleton,Supported,False,False,1,False,76,35
